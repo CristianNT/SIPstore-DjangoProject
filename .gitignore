@@ -1,0 +1,25 @@
+# Entorno virtual
+venv/
+.env
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Migraciones (excepto __init__.py)
+*/migrations/*
+!*/migrations/__init__.py
+
+# Base de datos
+db.sqlite3
+
+# Archivos estáticos o media pesados
+media/
+staticfiles/
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
