@@ -1,7 +1,9 @@
+# !configuracion URL de store APP
 from django.urls import path
 from . import views
 
 urlpatterns = [
-    path('', views.index, name="index"),
+    path('paneles/', views.paneles, name="paneles"),
+    path('kits/',views.kits,name="kits")
     
 ]

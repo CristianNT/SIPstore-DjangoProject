@@ -1,0 +1,17 @@
+<!-- !agregar base  -->
+{% extends "base.html"%}
+
+<!-- !Blockeo de contenido -->
+{% block content %}
+<div class="tarjetas">
+    <h4>Kits de Construccion</h4>
+    {% include "t_kit.html" with kits=kits %}
+    <h4>Paneles SIP</h4>
+    <!-- !Incluir tarjetas -->
+    {% include "t_paneles.html" with paneles=paneles %}
+    
+</div>
+<p>
+    
+</p>
+{% endblock %}

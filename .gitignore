@@ -1,21 +1,20 @@
 # Entorno virtual
 venv/
+env/
+virtualenv/
 .env
 
 # Archivos compilados de Python
 __pycache__/
-*.pyc
+*.py[cod]
 *.pyo
 *.pyd
 
-# Migraciones (excepto __init__.py)
-*/migrations/*
-!*/migrations/__init__.py
-
 # Base de datos
-db.sqlite3
+*.sqlite3
+*.sqlite3-journal
 
-# Archivos estáticos o media pesados
+# Archivos estáticos o media
 media/
 staticfiles/
 
@@ -23,3 +22,13 @@ staticfiles/
 .vscode/
 .idea/
 *.swp
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Logs y caché
+*.log
+logs/
+.pytest_cache/
+coverage/
+*.cache
